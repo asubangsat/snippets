@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.1.22
+
 - misc fixes
 
 - misc fixes
